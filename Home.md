@@ -11,4 +11,4 @@ Well I found a way to use less hardcoded data, which is great but I still need t
 
 2/16/2021
 9:05 PM
-Launching the app was successful and already up to 60 downloads. Just fixed an issue with the ship being too close to the users thumb. Haven't uploaded in a bit but thats cool 
+Launching the app was successful and already up to 60 downloads. Just fixed an issue with the ship being too close to the users thumb.
