@@ -3,3 +3,12 @@ While this should be used for telling how and what the app does, I frankly could
 1/31/2021 
 7:41 PM
 oooook. Well I just finished the version of the app that needs to be submitted. Luckily because of my incredible coding skills I hardcoded all the different sizes and values for the devices which took many hours but who cares because it works. I need to later figure out how to actually make it work for every device without the hard-coding, which shouldn't be hard but I would have to change a lot of code and I don't have the time for that... Well, I probably do but I'm not going to go through the effort now.
+
+2/7/2021
+8:00 PM
+Well I found a way to use less hardcoded data, which is great but I still need to get rid of all of it.
+
+
+2/16/2021
+9:05 PM
+Launching the app was successful and already up to 60 downloads. Just fixed an issue with the ship being too close to the users thumb. Haven't uploaded in a bit but thats cool 
