@@ -12,3 +12,7 @@ Well I found a way to use less hardcoded data, which is great but I still need t
 2/16/2021
 9:05 PM
 Launching the app was successful and already up to 60 downloads. Just fixed an issue with the ship being too close to the users thumb.
+
+2/17/2021
+9:29 PM
+Added and extra heart when buying heart upgrade to make it more temping to players. Also made it so that if you already bought upgrade it would update to new amount of hearts.
