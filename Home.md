@@ -1,4 +1,4 @@
-While this should be used for telling how and what the app does, I frankly couldn't care less and am going to use this for my notes and thought process behind the app.
+While this should be used for telling how and what the app does, frankly I couldn't care less and am going to use this for my notes and thought process behind the app.
 
 1/31/2021 
 7:41 PM
