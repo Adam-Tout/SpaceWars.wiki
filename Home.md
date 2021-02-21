@@ -16,3 +16,7 @@ Launching the app was successful and already up to 60 downloads. Just fixed an i
 2/17/2021
 9:29 PM
 Added and extra heart when buying heart upgrade to make it more temping to players. Also made it so that if you already bought upgrade it would update to new amount of hearts.
+
+2/21/2021
+2:49 PM
+Doubles the players health instead of 2 extra hearts. Also made the hearts smaller so more hearts can fit area. Changed implementation to check if upgrade is already bought with hears and change to new amount of hearts.
